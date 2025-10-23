@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Universal */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Root */
+:root {
+    --red: hsl(0, 78%, 62%);
+    --cyan: hsl(180, 62%, 55%);
+    --orange: hsl(34, 97%, 64%);
+    --blue: hsl(212, 86%, 64%);
+
+    --grey-500: hsl(234, 12%, 34%);
+    --grey-400: hsl(212, 6%, 44%);
+    --white: hsl(0, 0%, 100%);
+}
+
+/* Body */
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    background-color: #FAFAFA;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-size: .9rem;
+    color: var(--grey-400);
+    font-weight: 400;
+}
+
+.page-wrapper {
+    padding: 50px 20px;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.text-wrapper {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.title {
+    font-weight: 200;
+    color: var(--grey-500);
+    line-height: 1.3;
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+}
+
+.bold-title {
+    font-weight: 600;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--white);
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.card-line {
+    width: 100%;
+    height: 5px;
+    background-color: var(--cyan);
+}
+
+.card-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-weight: 600;
+    color: var(--grey-500);
+    margin-bottom: 5px;
+}
+
+.card-text {
+    max-width: 250px;
+    margin-bottom: 30px;
+}
+
+.card-icon {
+    align-self: flex-end;
+    margin-top: auto;
+}
+
+.red-line {
+    background-color: var(--red);
+}
+
+.yellow-line {
+    background-color: var(--orange);
+}
+
+.blue-line {
+    background-color: var(--blue);
+}
+
+/* Desktop */
+@media screen and (min-width: 768px) {
+    .card-grid {
+        grid-template-columns: repeat(3,1fr);
+        grid-auto-rows: minmax(100px, auto);
+        gap: 30px;
+    }
+    .card:nth-child(1) {
+        grid-column: 1;
+        grid-row: 2 / span 2;
+    }
+    .card:nth-child(2) {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+    
+    .card:nth-child(3) {
+        grid-column: 2;
+        grid-row: 3 / span 2;
+    }
+    
+    .card:nth-child(4) {
+        grid-column: 3;
+        grid-row: 2 / span 2;
+    }
+    .intro-text {
+        max-width: 520px;
+        margin: auto;
+    }
+}
+/* Attribution */
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
